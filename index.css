@@ -1,0 +1,14 @@
+body {
+  background: green;
+}
+
+h1 {
+  color: blue;
+  border: 1px white solid;
+}
+
+img {
+width: 200px;
+height: 200px;
+border: 2px white solid;
+}
